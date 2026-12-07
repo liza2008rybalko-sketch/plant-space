@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Монстера | Plant Space</title>
+  <meta name="description" content="Догляд за монстерою: світло, полив, температура, пересадка. Шпаргалка в PDF.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Plant Space</a>
+      <nav aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html" aria-current="location">Каталог</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="index.html#weather">Погода</a></li>
+          <li><a href="register.html">Профіль</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <article class="container">
+
+      <header class="plant-intro">
+        <h1>Монстера</h1>
+        <p class="latin">Monstera deliciosa</p>
+
+        <figure class="plant-photo">
+          <img src="img/monstera.jpg" width="640" height="480" alt="Монстера з великим розрізаним листям">
+          <figcaption>Монстера в яскравій кімнаті без прямого сонця.</figcaption>
+        </figure>
+
+        <aside class="tips" aria-labelledby="tips-title">
+          <h2 id="tips-title">Швидкі поради</h2>
+          <ul>
+            <li>Протирайте листя вологою тканиною.</li>
+            <li>Не ставте поруч з батареєю.</li>
+            <li>Дайте опору для повітряних коренів.</li>
+          </ul>
+        </aside>
+
+        <p>Монстера - це одна з найпопулярніших кімнатних рослин. Вона швидко росте, а з віком листя отримує характерні розрізи та отвори. Для новачка це хороший вибір: рослина прощає невеликі помилки в догляді.</p>
+        <p id="safe">Увага: сік монстери може подразнити шкіру та слизові, тому тримайте рослину подалі від котів і собак.</p>
+        <p>Нижче зібрано основні параметри догляду, кроки пересадки та коротке відео.</p>
+      </header>
+
+      <section aria-labelledby="care-title">
+        <h2 id="care-title">Догляд у двох словах</h2>
+        <div class="table-wrap">
+          <table class="care-table">
+            <caption>Основні умови для монстери</caption>
+            <thead>
+              <tr>
+                <th scope="col">Параметр</th>
+                <th scope="col">Рекомендація</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Світло</th><td>Яскраве розсіяне, без прямого сонця</td></tr>
+              <tr><th scope="row">Полив</th><td>Коли верхній шар ґрунту підсох на 3 см</td></tr>
+              <tr><th scope="row">Температура</th><td>18-27 °C</td></tr>
+              <tr><th scope="row">Вологість повітря</th><td>Помірна, 50-60 %</td></tr>
+              <tr><th scope="row">Підживлення</th><td>Раз на місяць навесні й влітку</td></tr>
+              <tr><th scope="row">Складність</th><td>Для новачків</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="actions">
+          <a class="button" href="docs/monstera-cheatsheet.pdf" download>Скачати шпаргалку</a>
+          <button class="button button-light" type="button">Додати до моїх рослин</button>
+        </div>
+      </section>
+
+      <section aria-labelledby="repot-title">
+        <h2 id="repot-title">Як пересадити монстеру</h2>
+        <ol class="steps">
+          <li>Оберіть горщик на 2-3 см ширший за попередній із дренажними отворами.</li>
+          <li>Насипте на дно шар дренажу, а зверху трохи ґрунту.</li>
+          <li>Обережно витягніть рослину та струсіть старий ґрунт.</li>
+          <li>Поставте монстеру в новий горщик і досипте свіжий субстрат.</li>
+          <li>Полийте та поставте рослину в світле місце без протягів.</li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="video-title">
+        <h2 id="video-title">Відео про догляд</h2>
+        <video controls preload="none" poster="img/monstera.jpg" aria-label="Відео про догляд за монстерою">
+          <source src="media/care-demo.mp4" type="video/mp4">
+          Ваш браузер не підтримує відео.
+        </video>
+      </section>
+
+      <section aria-labelledby="comments-title">
+        <h2 id="comments-title">Коментарі</h2>
+        <ul class="comments">
+          <li>
+            <span class="author">Олена</span><time datetime="2026-12-05T18:40">5 грудня, 18:40</time>
+            <p>Моя монстера стоїть біля східного вікна, і листя в неї величезне.</p>
+          </li>
+          <li>
+            <span class="author">Андрій</span><time datetime="2026-12-04T10:20">4 грудня, 10:20</time>
+            <p>Дякую за таблицю, нарешті зрозумів, як часто поливати взимку.</p>
+          </li>
+        </ul>
+
+        <form action="plant.html" method="get">
+          <fieldset>
+            <legend>Додати коментар</legend>
+            <div class="field">
+              <label for="c-name">Ім'я</label>
+              <input id="c-name" name="name" type="text" required maxlength="40" autocomplete="nickname">
+            </div>
+            <div class="field">
+              <label for="c-text">Ваш коментар</label>
+              <textarea id="c-text" name="comment" required maxlength="500" placeholder="Введіть коментар"></textarea>
+            </div>
+            <button class="button" type="submit">Надіслати</button>
+          </fieldset>
+        </form>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Plant Space: спільнота любителів кімнатних рослин.</p>
+      <p><a href="index.html">Головна</a> · <a href="catalog.html">Каталог</a> · <a href="mailto:hello@plantspace.example">hello@plantspace.example</a></p>
+      <p>Навчальний проєкт, КМ-53.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Повернутися нагору">↑</a>
+</body>
+</html>

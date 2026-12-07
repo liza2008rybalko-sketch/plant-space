@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Реєстрація | Plant Space</title>
+  <meta name="description" content="Створіть профіль у спільноті Plant Space.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Plant Space</a>
+      <nav aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="index.html#weather">Погода</a></li>
+          <li><a href="register.html" aria-current="page">Профіль</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <h1>Реєстрація</h1>
+      <p>Створіть профіль, щоб додавати фото, коментувати й зберігати улюблені рослини.</p>
+
+      <div class="form-layout">
+        <form class="form-main" action="register.html" method="post">
+          <fieldset>
+            <legend>Ваші дані</legend>
+            <div class="field">
+              <label for="name">Ім'я</label>
+              <input id="name" name="name" type="text" required minlength="2" maxlength="40" autocomplete="nickname" placeholder="Як вас називати">
+            </div>
+            <div class="field">
+              <label for="email">Електронна пошта</label>
+              <input id="email" name="email" type="email" required autocomplete="email" placeholder="name@example.com">
+            </div>
+            <div class="field">
+              <label for="password">Пароль</label>
+              <input id="password" name="password" type="password" required minlength="8" autocomplete="new-password" aria-describedby="pass-hint">
+              <span class="hint" id="pass-hint">Не менше 8 символів.</span>
+            </div>
+            <div class="field">
+              <label for="password2">Повторіть пароль</label>
+              <input id="password2" name="password2" type="password" required minlength="8" autocomplete="new-password">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Про вас</legend>
+            <div class="field">
+              <label for="level">Ваш досвід з рослинами</label>
+              <select id="level" name="level">
+                <option value="beginner">Новачок</option>
+                <option value="medium">Середній</option>
+                <option value="pro">Досвідчений</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="about">Розкажіть про свої рослини</label>
+              <textarea id="about" name="about" maxlength="300" placeholder="Необов'язково"></textarea>
+            </div>
+            <div class="field">
+              <label class="checkbox-label" for="agree"><input id="agree" name="agree" type="checkbox" required>Погоджуюсь із правилами спільноти</label>
+            </div>
+          </fieldset>
+
+          <button class="button" type="submit">Зареєструватися</button>
+        </form>
+
+        <aside class="form-side" aria-labelledby="why-title">
+          <h2 id="why-title">Що дає профіль</h2>
+          <ul>
+            <li>Додавати власні фото рослин у галерею.</li>
+            <li>Писати коментарі до статей.</li>
+            <li>Зберігати рослини у список «Мої рослини».</li>
+            <li>Скачувати шпаргалки з догляду.</li>
+          </ul>
+          <p class="hint">Форма поки не надсилає дані. Перевірка введення буде в лабораторній 3, а сервер у лабораторній 5.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Plant Space: спільнота любителів кімнатних рослин.</p>
+      <p><a href="index.html">Головна</a> · <a href="catalog.html">Каталог</a> · <a href="mailto:hello@plantspace.example">hello@plantspace.example</a></p>
+      <p>Навчальний проєкт, КМ-53.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Повернутися нагору">↑</a>
+</body>
+</html>
