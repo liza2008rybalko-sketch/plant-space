@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plant Space: спільнота любителів кімнатних рослин</title>
+  <meta name="description" content="Каталог кімнатних рослин, галерея спільноти, погода та поради з догляду.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Plant Space</a>
+      <nav aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="index.html#weather">Погода</a></li>
+          <li><a href="register.html">Профіль</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <figure class="hero">
+      <img src="img/room-with-plants.jpg" width="1600" height="640" alt="Світла кімната з рослинами на підвіконні, полицях і в підвісних горщиках">
+      <figcaption class="hero-text">
+        <h1>Приєднуйтесь до спільноти!</h1>
+        <p>Довідник кімнатних рослин, фото з чужих підвіконь та поради тих, хто вже вирощує те саме.</p>
+        <a class="button" href="register.html">Зареєструватися</a>
+        <a class="button button-light" href="catalog.html">Відкрити каталог</a>
+      </figcaption>
+    </figure>
+
+    <section class="section" id="weather" aria-labelledby="weather-title">
+      <div class="container">
+        <h2 id="weather-title">Погода для рослин</h2>
+        <p>Київ, сьогодні. Демонстраційні дані: живий прогноз з'явиться в лабораторній 4.</p>
+        <ul class="weather-strip">
+          <li><strong>+3 °C</strong>Температура</li>
+          <li><strong>82 %</strong>Вологість повітря</li>
+          <li><strong>4 м/с</strong>Вітер</li>
+          <li><strong>Не провітрювати</strong>Порада для фікуса біля вікна</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title">Галерея спільноти</h2>
+        <ul class="cards">
+          <li>
+            <article class="card">
+              <span class="badge">Новий допис</span>
+              <img src="img/orchid.jpg" width="480" height="320" alt="Орхідея з квітами на підвіконні">
+              <div class="card-body">
+                <h3>Моя орхідея нарешті розцвіла</h3>
+                <p>Олена, 5 грудня</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <span class="badge">Популярне</span>
+              <img src="img/monstera.jpg" width="480" height="320" alt="Монстера з розрізаним листям">
+              <div class="card-body">
+                <h3>Монстера за рік: було і стало</h3>
+                <p>Андрій, 4 грудня</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <span class="badge">Порада</span>
+              <img src="img/ficus.jpg" width="480" height="320" alt="Фікус каучуконосний із глянцевим листям">
+              <div class="card-body">
+                <h3>Фікус скинув листя після переїзду</h3>
+                <p>Ірина, 3 грудня</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="comments-title">
+      <div class="container">
+        <h2 id="comments-title">Останні коментарі</h2>
+        <ul class="comments">
+          <li>
+            <span class="author">Олена</span><time datetime="2026-12-05T18:40">5 грудня, 18:40</time>
+            <p>Гарний приріст! Я пересаджувала свою монстеру навесні, і вона почала давати нові листки щомісяця.</p>
+          </li>
+          <li>
+            <span class="author">Андрій</span><time datetime="2026-12-05T12:15">5 грудня, 12:15</time>
+            <p>Орхідею краще не переставляти під час цвітіння, тоді квіти тримаються довше.</p>
+          </li>
+          <li>
+            <span class="author">Ірина</span><time datetime="2026-12-04T21:05">4 грудня, 21:05</time>
+            <p>Після переїзду на інше вікно мій фікус скинув три листки. За тиждень перестав, не панікуйте.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Plant Space: спільнота любителів кімнатних рослин.</p>
+      <p><a href="catalog.html">Каталог</a> · <a href="register.html">Профіль</a> · <a href="mailto:hello@plantspace.example">hello@plantspace.example</a></p>
+      <p>Навчальний проєкт, КМ-53.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Повернутися нагору">↑</a>
+</body>
+</html>
