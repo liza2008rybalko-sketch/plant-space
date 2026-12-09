@@ -1,0 +1,7 @@
+# Plant Space, лабораторна 5
+
+Запуск:
+npm install
+node server.js
+
+Сайт: http://localhost:3000

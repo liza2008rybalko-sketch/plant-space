@@ -1,0 +1,20 @@
+{
+  "name": "plant-space",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@babel/core": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
+    "@babel/register": "^7.29.17",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

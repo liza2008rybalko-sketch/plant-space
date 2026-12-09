@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plant Space: спільнота любителів кімнатних рослин</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Каталог кімнатних рослин, галерея спільноти, погода та поради з догляду.">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/home-weather.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Plant Space</a>
+      <nav aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="weather.html">Погода</a></li>
+          <li><a href="register.html">Профіль</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <figure class="hero">
+      <img src="img/room-with-plants.jpg" width="1600" height="640" alt="Світла кімната з рослинами на підвіконні, полицях і в підвісних горщиках">
+      <figcaption class="hero-text">
+        <h1>Приєднуйтесь до спільноти!</h1>
+        <p>Довідник кімнатних рослин, фото з чужих підвіконь та поради тих, хто вже вирощує те саме.</p>
+        <a class="button" href="register.html">Зареєструватися</a>
+        <a class="button button-light" href="catalog.html">Відкрити каталог</a>
+      </figcaption>
+    </figure>
+
+    <section id="weather" class="section" aria-labelledby="home-weather-title">
+      <div class="container">
+        <h2 id="home-weather-title">Погода для рослин</h2>
+        <p id="home-weather-place">Завантажуємо погоду…</p>
+        <div id="home-weather" class="home-weather" aria-live="polite"></div>
+        <p><a href="weather.html">Змінити місто та дивитися прогноз на 7 днів →</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title">Галерея спільноти</h2>
+        <ul class="cards">
+          <li>
+            <article class="card">
+              <span class="badge">Новий допис</span>
+              <img src="img/orchid.jpg" width="480" height="320" alt="Орхідея з квітами на підвіконні">
+              <div class="card-body">
+                <h3>Моя орхідея нарешті розцвіла</h3>
+                <p>Олена, 5 грудня</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <span class="badge">Популярне</span>
+              <img src="img/monstera.jpg" width="480" height="320" alt="Монстера з розрізаним листям">
+              <div class="card-body">
+                <h3>Монстера за рік: було і стало</h3>
+                <p>Андрій, 4 грудня</p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <span class="badge">Порада</span>
+              <img src="img/ficus.jpg" width="480" height="320" alt="Фікус каучуконосний із глянцевим листям">
+              <div class="card-body">
+                <h3>Фікус скинув листя після переїзду</h3>
+                <p>Ірина, 3 грудня</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="comments-title">
+      <div class="container">
+        <h2 id="comments-title">Останні коментарі</h2>
+        <!--RECENT-->
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Plant Space: спільнота любителів кімнатних рослин.</p>
+      <p><a href="catalog.html">Каталог</a> · <a href="register.html">Профіль</a> · <a href="mailto:hello@plantspace.example">hello@plantspace.example</a></p>
+      <p>Навчальний проєкт, КМ-53.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Повернутися нагору">↑</a>
+</body>
+</html>
