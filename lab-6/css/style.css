@@ -1,0 +1,1090 @@
+/* Plant Space. Лабораторна робота 6. Єдиний зовнішній файл стилів */
+
+/* ---------- Змінні та базові стилі ---------- */
+:root {
+  --green-dark: #1f5a3e;
+  --green: #2f7d57;
+  --green-light: #d5e8d4;
+  --green-pale: #eef6ee;
+  --blue-pale: #e3f2fd;
+  --yellow-pale: #fff3bf;
+  --text: #1f2d24;
+  --muted: #5c6b61;
+  --white: #ffffff;
+  --radius: 0.75rem;
+  --shadow: 0 0.25rem 1rem rgba(31, 45, 36, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font: 1rem/1.6 Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background: #f7faf6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.75rem;
+  line-height: 1.25;
+  color: var(--green-dark);
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--green);
+}
+
+/* Псевдоклас :hover та :focus-visible */
+a:hover {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 0.2rem solid #f2b705;
+  outline-offset: 0.15rem;
+}
+
+/* Контейнер вирівнюється через відступи (блокова модель) */
+.container {
+  width: 92%;
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 2.5rem 0;
+}
+
+/* Селектор за ідентифікатором */
+#weather {
+  background: var(--blue-pale);
+}
+
+.skip-link {
+  position: absolute;
+  top: -4rem;
+  left: 1rem;
+  padding: 0.5rem 1rem;
+  background: var(--yellow-pale);
+  color: var(--text);
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0.5rem;
+}
+
+/* ---------- Шапка та навігація ---------- */
+/* position: sticky (позиціонування 1) */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--green-dark);
+  box-shadow: var(--shadow);
+}
+
+.header-inner nav {
+  display: inline-block;
+  width: 69%;
+  vertical-align: middle;
+}
+
+.header-inner nav {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--white);
+  text-decoration: none;
+  display: inline-block;
+  width: 30%;
+  vertical-align: middle;
+}
+
+/* Псевдоелемент ::before */
+.logo::before {
+  content: "";
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  margin-right: 0.5rem;
+  background: #8fd19e;
+  border-radius: 0 100% 0 100%;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Комбінатор нащадка */
+.menu a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 2rem;
+  transition: background 0.3s;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"],
+.menu a[aria-current="location"] {
+  background: var(--green);
+  color: var(--white);
+}
+
+/* ---------- Головний банер ---------- */
+.hero {
+  position: relative;
+  margin: 0;
+  max-height: 32rem;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 32rem;
+  object-fit: cover;
+}
+
+/* position: absolute (позиціонування 2) */
+.hero-text {
+  position: absolute;
+  left: 6%;
+  bottom: 12%;
+  width: 88%;
+  max-width: 34rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.88);
+  border-radius: var(--radius);
+  animation: fade-up 1s ease-out both;
+}
+
+.hero-text h1 {
+  margin-bottom: 0.5rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  font: bold 1rem Georgia, serif;
+  color: var(--white);
+  background: var(--green);
+  border: 0;
+  border-radius: 2rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.button:hover {
+  background: var(--green-dark);
+  color: var(--white);
+  transform: translateY(-0.15rem);
+}
+
+.button-light {
+  color: var(--green-dark);
+  background: var(--green-light);
+}
+
+.button-light:hover {
+  color: var(--white);
+}
+
+/* ---------- Блок погоди ---------- */
+.weather-strip {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.weather-strip li {
+  display: inline-block;
+  width: 23%;
+  margin: 0 1% 1rem 0;
+  vertical-align: top;
+  padding: 1rem;
+  text-align: center;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.weather-strip strong {
+  display: block;
+  font-size: 1.75rem;
+  color: var(--green-dark);
+}
+
+/* ---------- Інтерактивна кімната (карта зображення) ---------- */
+.room-wrap {
+  max-width: 800px;
+  overflow-x: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Розмір задано явно, щоб координати <area> збігалися з картинкою */
+.room-img {
+  width: 800px;
+  height: 600px;
+  max-width: none;
+  object-fit: cover;
+}
+
+.legend {
+  margin: 1rem 0 2rem;
+  padding-left: 1.25rem;
+  columns: 2;
+}
+
+/* ---------- Картки ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fade-up 0.8s ease-out both;
+}
+
+.card:hover {
+  transform: translateY(-0.4rem);
+}
+
+.card img {
+  width: 100%;
+  height: 14rem;
+  object-fit: cover;
+}
+
+/* Комбінатор дочірнього елемента */
+.card > .card-body {
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.card-body h3 {
+  margin-bottom: 0.25rem;
+}
+
+.latin {
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* Затримка анімації для карток: псевдоклас :nth-child */
+.cards li:nth-child(2) .card {
+  animation-delay: 0.15s;
+}
+
+.cards li:nth-child(3) .card {
+  animation-delay: 0.3s;
+}
+
+/* position: absolute всередині картки */
+.badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.85rem;
+  background: var(--yellow-pale);
+  border-radius: 2rem;
+}
+
+/* ---------- Каталог: пошук і фільтри ---------- */
+.filters {
+  margin-bottom: 2rem;
+  padding: 1.25rem;
+  background: var(--green-pale);
+  border-radius: var(--radius);
+}
+
+.filters .field {
+  display: inline-block;
+  width: 19%;
+  margin: 0 1.5% 1rem 0;
+  vertical-align: bottom;
+}
+
+.filters .button {
+  margin-bottom: 1rem;
+  vertical-align: bottom;
+}
+
+
+/* ---------- Сторінка рослини ---------- */
+.plant-intro::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* float: left (плаваючий елемент 1) */
+.plant-photo {
+  float: left;
+  width: 42%;
+  margin: 0 2rem 1rem 0;
+}
+
+.plant-photo img {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.plant-photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* float: right (плаваючий елемент 2) */
+.tips {
+  float: right;
+  width: 30%;
+  margin: 0 0 1rem 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--yellow-pale);
+  border-radius: var(--radius);
+}
+
+.tips h2 {
+  font-size: 1.15rem;
+}
+
+.tips ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+/* ---------- Таблиця ---------- */
+.table-wrap {
+  overflow-x: auto;
+  clear: both;
+}
+
+.care-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+}
+
+.care-table caption {
+  padding-bottom: 0.5rem;
+  text-align: left;
+  font-weight: bold;
+  color: var(--green-dark);
+}
+
+.care-table th,
+.care-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border: 1px solid var(--green-light);
+}
+
+.care-table thead th {
+  color: var(--white);
+  background: var(--green);
+}
+
+.care-table tbody th {
+  width: 30%;
+  background: var(--green-pale);
+}
+
+.care-table tbody tr:nth-child(even) td {
+  background: #f7faf6;
+}
+
+/* ---------- Списки, відео, посилання на PDF ---------- */
+.steps {
+  padding-left: 1.5rem;
+}
+
+.steps li {
+  margin-bottom: 0.5rem;
+}
+
+.steps li::marker {
+  font-weight: bold;
+  color: var(--green);
+}
+
+/* Селектор за атрибутом */
+a[href$=".pdf"]::after {
+  content: " (PDF)";
+  font-size: 0.85rem;
+  color: inherit;
+  opacity: 0.8;
+}
+
+.actions {
+  margin: 1.5rem 0;
+}
+
+.actions .button {
+  margin: 0 1rem 1rem 0;
+}
+
+video {
+  display: block;
+  width: 100%;
+  max-width: 40rem;
+  margin-bottom: 2rem;
+  background: #1f2d24;
+  border-radius: var(--radius);
+}
+
+/* ---------- Коментарі ---------- */
+.comments {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.comments li {
+  padding: 1rem 1.25rem;
+  background: var(--white);
+  border-left: 0.3rem solid var(--green);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+/* Комбінатор сусіда: відступ між коментарями */
+.comments li + li {
+  margin-top: 0.75rem;
+}
+
+.comments .author {
+  font-weight: bold;
+  color: var(--green-dark);
+}
+
+.comments time {
+  margin-left: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ---------- Форми ---------- */
+form fieldset {
+  margin: 0 0 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid var(--green-light);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-weight: bold;
+  color: var(--green-dark);
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  font: inherit;
+  color: var(--text);
+  background: var(--white);
+  border: 1px solid #aebfb3;
+  border-radius: 0.5rem;
+}
+
+/* Псевдоклас :focus і псевдоелемент ::placeholder */
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--green);
+  outline: 0.2rem solid var(--green-light);
+}
+
+::placeholder {
+  color: #8a988f;
+}
+
+/* Селектори за атрибутом */
+input[type="email"],
+input[type="password"] {
+  background: var(--green-pale);
+}
+
+input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+  margin-right: 0.5rem;
+}
+
+input[required] {
+  border-left: 0.3rem solid var(--green);
+}
+
+.checkbox-label {
+  font-weight: normal;
+}
+
+textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.form-main {
+  display: inline-block;
+  width: 62%;
+  margin-right: 3%;
+  vertical-align: top;
+}
+
+.form-side {
+  display: inline-block;
+  width: 33%;
+  vertical-align: top;
+  padding: 1.25rem;
+  background: var(--green-pale);
+  border-radius: var(--radius);
+}
+
+.form-side ul {
+  padding-left: 1.1rem;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ---------- Кнопка "Нагору": position: fixed (позиціонування 3) ---------- */
+.to-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 60;
+  width: 3rem;
+  height: 3rem;
+  line-height: 3rem;
+  text-align: center;
+  font-size: 1.25rem;
+  color: var(--white);
+  background: var(--green);
+  border-radius: 50%;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.to-top:hover {
+  background: var(--green-dark);
+  color: var(--white);
+}
+
+/* ---------- Підвал ---------- */
+.site-footer {
+  padding: 2rem 0;
+  color: var(--white);
+  background: var(--green-dark);
+}
+
+.site-footer a {
+  color: #bfe6c9;
+}
+
+.footer-inner p {
+  margin: 0;
+  display: inline-block;
+  width: 32%;
+  vertical-align: top;
+}
+
+/* ---------- Анімація ---------- */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Віджет погоди (React) ---------- */
+.weather-form {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  background: var(--green-pale);
+  border-radius: var(--radius);
+}
+
+.weather-form .field {
+  display: inline-block;
+  width: 40%;
+  margin: 0 1.5% 1rem 0;
+  vertical-align: bottom;
+}
+
+.weather-form .button {
+  margin: 0 1rem 1rem 0;
+}
+
+.loader {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: var(--white);
+  border: 1px solid var(--green-light);
+  border-radius: var(--radius);
+}
+
+.loader-spinner {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-right: 0.75rem;
+  border: 3px solid var(--green-light);
+  border-top-color: var(--green);
+  border-radius: 50%;
+  vertical-align: middle;
+  animation: weather-spin 0.8s linear infinite;
+}
+
+@keyframes weather-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.weather-error {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  color: #7a1f1f;
+  background: #fdecec;
+  border: 1px solid #e3a5a5;
+  border-radius: var(--radius);
+}
+
+/* Горизонтальна стрічка прогнозу зі скролінгом */
+.forecast {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 11rem;
+  gap: 1rem;
+  margin: 1rem 0 0.5rem;
+  padding: 0 0 1rem;
+  overflow-x: auto;
+  list-style: none;
+}
+
+.day-card {
+  padding: 1rem;
+  text-align: center;
+  background: var(--white);
+  border: 1px solid var(--green-light);
+  border-radius: var(--radius);
+}
+
+.day-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.day-icon {
+  margin: 0;
+  font-size: 2.25rem;
+}
+
+.day-desc {
+  margin: 0.25rem 0 0.5rem;
+}
+
+.day-temp {
+  margin: 0 0 0.5rem;
+  font-weight: bold;
+}
+
+.day-extra {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.forecast-end {
+  padding: 1rem;
+  text-align: center;
+  color: var(--green);
+  border: 1px dashed var(--green-light);
+  border-radius: var(--radius);
+}
+
+.forecast-end p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+/* ---------- Погода на головній ---------- */
+.home-weather {
+  margin: 1.5rem 0;
+}
+
+.home-weather-card {
+  display: inline-block;
+  width: 30%;
+  margin-right: 3%;
+  padding: 1.25rem;
+  text-align: center;
+  vertical-align: top;
+  background: var(--white);
+  border: 1px solid var(--green-light);
+  border-radius: var(--radius);
+}
+
+.home-weather-icon {
+  margin: 0;
+  font-size: 3rem;
+}
+
+.home-weather-temp {
+  margin: 0.25rem 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.home-weather-desc {
+  margin: 0;
+}
+
+.plant-bubble {
+  position: relative;
+  display: inline-block;
+  width: 64%;
+  padding: 1.25rem;
+  vertical-align: top;
+  background: var(--green-pale);
+  border-radius: var(--radius);
+}
+
+.plant-bubble::before {
+  content: "";
+  position: absolute;
+  top: 2rem;
+  left: -0.75rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: var(--green-pale);
+  transform: rotate(45deg);
+}
+
+.plant-says {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.plant-name {
+  margin: 0;
+  font-weight: bold;
+  color: var(--green);
+}
+
+
+/* ---------- Адаптивність ---------- */
+@media (max-width: 56rem) {
+  .plant-photo,
+  .tips {
+    float: none;
+    width: 100%;
+    margin: 0 0 1.25rem;
+  }
+
+  .legend {
+    columns: 1;
+  }
+
+  .weather-strip li {
+    width: 48%;
+  }
+
+  .filters .field {
+   width: 100%;
+   margin-right: 0;
+  }
+
+    .weather-form .field {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .form-main,
+  .form-side { 
+   width: 100%;
+   margin-right: 0;
+  }
+
+  .footer-inner p { 
+    width: 100%; 
+    margin-bottom: 0.5rem; 
+  }
+
+    .logo,
+  .header-inner nav {
+    width: 100%;
+  }
+
+  .menu {
+    justify-content: flex-start;
+  }
+
+    .home-weather-card,
+  .plant-bubble {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 1rem;
+  }
+
+  .plant-bubble::before {
+    display: none;
+  }
+
+}
+
+@media (max-width: 40rem) {
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero img {
+    height: 24rem;
+  }
+
+  .hero-text {
+    left: 4%;
+    bottom: 6%;
+    width: 92%;
+    padding: 1rem;
+  }
+
+  .weather-strip li {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+/* Повага до налаштувань користувача щодо анімацій */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.field-error {
+  margin: 0.3rem 0 0;
+  color: #b3382c;
+  font-size: 0.9rem;
+}
+
+#form-message {
+  margin: 0 0 1rem;
+  font-weight: 600;
+}
+
+#form-message.error {
+  color: #b3382c;
+}
+
+#form-message.success {
+  color: #1e6b3a;
+}
+
+#tip-text {
+  margin: 0.6rem 0 0;
+}
+
+.comments + nav .pagination {
+  margin: 0 0 1.5rem;
+}
+
+.theme-switch p {
+  margin-top: 1rem;
+}
+
+body.night {
+  background: #131b17;
+  --text: #e8f1ea;
+  --white: #1f2b25;
+  --green-pale: #1a251f;
+  --green-light: #2c4538;
+  --blue-pale: #182733;
+  --yellow-pale: #3a3418;
+  --muted: #a9b8ae;
+}
+
+body.night h1,
+body.night h2,
+body.night h3 {
+  color: #a7dfb4;
+}
+
+body.night .button-light {
+  color: #e8f1ea;
+}
+
+.menu-user {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--white);
+}
+
+.profile-data {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.5rem;
+  margin: 0 0 2rem;
+}
+
+.profile-data dt {
+  font-weight: bold;
+}
+
+.profile-data dd {
+  margin: 0;
+}
+
+.my-plants {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.my-plants li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.my-plants form {
+  margin: 0;
+}
+
+.add-plant {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.add-plant label {
+  margin: 0;
+}
+
+.add-plant select {
+  width: auto;
+  min-width: 14rem;
+}
+
+.add-plant input[type="text"] {
+  width: auto;
+  min-width: 14rem;
+}
+
+.plant-detail img {
+  max-width: 100%;
+  height: auto;
+}
+
+.pagination {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+.pagination a {
+  display: inline-block;
+  min-width: 2.5rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--green);
+  border-radius: var(--radius);
+  text-align: center;
+  text-decoration: none;
+  color: var(--green-dark);
+}
+
+.pagination a:hover {
+  background: var(--green-light);
+}
+
+.pagination a[aria-current="page"] {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  color: #ffffff;
+}

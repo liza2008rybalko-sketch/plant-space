@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вхід | Plant Space</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Plant Space</a>
+      <nav aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="weather.html">Погода</a></li>
+          <li><a href="register.html">Профіль</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <h1>Вхід</h1>
+      <p>Немає акаунта? <a href="register.html">Зареєструватися</a></p>
+      <form class="form-main" action="login.html" method="post">
+        <fieldset>
+          <legend>Ваші дані</legend>
+          <div class="field">
+            <label for="email">Електронна пошта</label>
+            <input id="email" name="email" type="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="password">Пароль</label>
+            <input id="password" name="password" type="password" required autocomplete="current-password">
+          </div>
+        </fieldset>
+        <p id="form-message" role="alert"></p>
+        <button class="button" type="submit">Увійти</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Plant Space: спільнота любителів кімнатних рослин.</p>
+      <p><a href="index.html">Головна</a> · <a href="catalog.html">Каталог</a></p>
+      <p>Навчальний проєкт, КМ-53.</p>
+    </div>
+  </footer>
+</body>
+</html>

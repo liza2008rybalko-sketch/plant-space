@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог рослин | Plant Space</title>
+  <link rel="icon" href="data:,"> 
+  <meta name="description" content="Каталог кімнатних рослин з пошуком і фільтрами за світлом, поливом та рівнем складності.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Plant Space</a>
+      <nav aria-label="Головне меню">
+        <ul class="menu">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="catalog.html" aria-current="page">Каталог</a></li>
+          <li><a href="index.html#gallery">Галерея</a></li>
+          <li><a href="weather.html">Погода</a></li>
+          <li><a href="register.html">Профіль</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <h1>Каталог рослин</h1>
+      <p>Оберіть рослину за світлом у вашій кімнаті, частотою поливу та власним досвідом.</p>
+
+      <section aria-labelledby="room-title">
+        <h2 id="room-title">Підберіть рослину за місцем у кімнаті</h2>
+        <p>Натисніть на частину кімнати, і ми покажемо рослину, яка там добре почуватиметься.</p>
+        <div class="room-wrap">
+          <img class="room-img" src="img/room-with-plants.jpg" width="800" height="600" usemap="#room-map"
+               alt="Світла кімната з диваном, вікнами, полицями та рослинами в підвісних горщиках">
+        </div>
+        <map name="room-map" id="room-map">
+          <area shape="rect" coords="200,170,425,240" href="#orchid" alt="Полиця на вікні: орхідея" title="Полиця на вікні">
+          <area shape="rect" coords="120,95,260,345" href="#ficus" alt="Підвісні горщики: фікус каучуконосний" title="Підвісні горщики">
+          <area shape="rect" coords="145,395,500,540" href="#monstera" alt="Диван: монстера" title="Диван">
+          <area shape="rect" coords="465,390,600,450" href="#snake-plant" alt="Ящик з рослинами біля вікна: сансевієрія" title="Ящик біля вікна">
+          <area shape="rect" coords="600,110,800,350" href="#aloe" alt="Полиці праворуч: алое" title="Полиці праворуч">
+        </map>
+        <ul class="legend">
+          <li>Підвісні горщики: фікус каучуконосний.</li>
+          <li>Полиця на вікні: орхідея.</li>
+          <li>Диван: монстера любить простір.</li>
+          <li>Ящик біля вікна: сансевієрія.</li>
+          <li>Полиці праворуч: алое.</li>
+        </ul>
+      </section>
+
+      <form class="filters" action="catalog.html" method="get" role="search" aria-label="Пошук і фільтри">
+        <div class="field">
+          <label for="q">Пошук за назвою</label>
+          <input id="q" name="q" type="search" placeholder="Наприклад, монстера">
+        </div>
+        <div class="field">
+          <label for="light-select">Світло</label>
+          <select id="light-select" name="light">
+            <option value="">Будь-яке</option>
+            <option value="bright">Яскраве</option>
+            <option value="diffused">Розсіяне</option>
+            <option value="shade">Тінь</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="water-select">Полив</label>
+          <select id="water-select" name="water">
+            <option value="">Будь-який</option>
+            <option value="rare">Рідко</option>
+            <option value="medium">Помірно</option>
+            <option value="often">Часто</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="level-select">Рівень</label>
+          <select id="level-select" name="level">
+            <option value="">Будь-який</option>
+            <option value="beginner">Новачок</option>
+            <option value="medium">Середній</option>
+            <option value="pro">Досвідчений</option>
+          </select>
+        </div>
+        <button class="button" type="submit">Знайти</button>
+      </form>
+
+      <ul class="cards">
+        <li>
+          <article class="card" id="monstera">
+            <span class="badge">Новачок</span>
+            <img src="img/monstera.jpg" width="480" height="320" alt="Монстера з великим розрізаним листям">
+            <div class="card-body">
+              <h3><a href="plant.html">Монстера</a></h3>
+              <p class="latin">Monstera deliciosa</p>
+              <p>Світло: розсіяне. Полив: помірний.</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="ficus">
+            <span class="badge">Новачок</span>
+            <img src="img/ficus.jpg" width="480" height="320" alt="Фікус каучуконосний із глянцевим листям">
+            <div class="card-body">
+              <h3>Фікус каучуконосний</h3>
+              <p class="latin">Ficus elastica</p>
+              <p>Світло: яскраве розсіяне. Полив: помірний.</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="orchid">
+            <span class="badge">Середній</span>
+            <img src="img/orchid.jpg" width="480" height="320" alt="Орхідея фаленопсис із білими квітами">
+            <div class="card-body">
+              <h3>Орхідея</h3>
+              <p class="latin">Phalaenopsis</p>
+              <p>Світло: розсіяне. Полив: раз на тиждень.</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="cactus">
+            <span class="badge">Новачок</span>
+            <img src="img/cactus.jpg" width="480" height="320" alt="Кактус опунція з плоскими стеблами">
+            <div class="card-body">
+              <h3>Кактус (опунція)</h3>
+              <p class="latin">Opuntia</p>
+              <p>Світло: яскраве сонце. Полив: рідкий.</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="aloe">
+            <span class="badge">Новачок</span>
+            <img src="img/aloe.jpg" width="480" height="320" alt="Алое з м'ясистим листям у горщику">
+            <div class="card-body">
+              <h3>Алое</h3>
+              <p class="latin">Aloe vera</p>
+              <p>Світло: яскраве. Полив: рідкий.</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="card" id="snake-plant">
+            <span class="badge">Новачок</span>
+            <img src="img/snake-plant.jpg" width="480" height="320" alt="Сансевієрія з довгим смугастим листям">
+            <div class="card-body">
+              <h3>Сансевієрія</h3>
+              <p class="latin">Dracaena trifasciata</p>
+              <p>Світло: будь-яке. Полив: рідкий.</p>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Plant Space: спільнота любителів кімнатних рослин.</p>
+      <p><a href="index.html">Головна</a> · <a href="register.html">Профіль</a> · <a href="mailto:hello@plantspace.example">hello@plantspace.example</a></p>
+      <p>Навчальний проєкт, КМ-53.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Повернутися нагору">↑</a>
+</body>
+</html>
